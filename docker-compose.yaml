@@ -1,0 +1,5 @@
+services:
+  mcp-server:
+    image: demo-mcp-server-local
+    network_mode: "host"
+    
